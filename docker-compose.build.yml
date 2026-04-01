@@ -1,0 +1,8 @@
+services:
+  backend:
+    build: ./Backend
+    image: rushi1501/notes-backend:latest
+
+  frontend:
+    build: ./Frontend
+    image: rushi1501/notes-frontend:latest
